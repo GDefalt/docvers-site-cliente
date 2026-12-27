@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Ilustração: pastas e documentos conectados">
+  <rect width="640" height="480" fill="#f2f3ff"/>
+  <g stroke="#bac3ff" stroke-width="3" stroke-dasharray="6 8" fill="none"><path d="M320 200 L170 330"/><path d="M320 200 L320 340"/><path d="M320 200 L470 330"/></g>
+  <rect x="240" y="110" width="160" height="110" rx="14" fill="#3f51b5"/><rect x="240" y="96" width="70" height="26" rx="8" fill="#24389c"/>
+  <rect x="268" y="150" width="104" height="10" rx="5" fill="#dee0ff"/><rect x="268" y="172" width="70" height="10" rx="5" fill="#bac3ff"/>
+  <g><rect x="100" y="300" width="140" height="96" rx="12" fill="#6df5e1"/><rect x="100" y="288" width="58" height="22" rx="7" fill="#4fdbc8"/><rect x="124" y="334" width="92" height="9" rx="4" fill="#006b5f" opacity=".55"/></g>
+  <g><rect x="250" y="310" width="140" height="96" rx="12" fill="#dee0ff"/><rect x="250" y="298" width="58" height="22" rx="7" fill="#bac3ff"/><rect x="274" y="344" width="92" height="9" rx="4" fill="#3f51b5" opacity=".55"/></g>
+  <g><rect x="400" y="300" width="140" height="96" rx="12" fill="#6df5e1"/><rect x="400" y="288" width="58" height="22" rx="7" fill="#4fdbc8"/><rect x="424" y="334" width="92" height="9" rx="4" fill="#006b5f" opacity=".55"/></g>
+  <rect x="430" y="70" width="86" height="108" rx="8" fill="#fff" stroke="#c5c5d4" stroke-width="2"/><rect x="444" y="92" width="58" height="7" rx="3" fill="#bac3ff"/><rect x="444" y="110" width="44" height="7" rx="3" fill="#dae2fd"/><rect x="444" y="128" width="52" height="7" rx="3" fill="#dae2fd"/>
+  <circle cx="132" cy="120" r="34" fill="#fff" stroke="#c5c5d4" stroke-width="2"/><path d="M118 120 l10 10 l18 -20" fill="none" stroke="#16a34a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
